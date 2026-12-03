@@ -1,0 +1,55 @@
+{
+    "project": "WasteVision Analytics",
+    "classes": [
+        "battery",
+        "cardboard",
+        "glass",
+        "metal",
+        "organic",
+        "paper",
+        "plastic",
+        "textile",
+        "trash"
+    ],
+    "fractions": [
+        10,
+        25,
+        50,
+        100
+    ],
+    "encoder": "dinov2_vits14",
+    "image_size": 224,
+    "seed": 42,
+    "epochs": 15,
+    "batch_size": 32,
+    "n_dataset": 1997,
+    "n_train": 1597,
+    "n_test": 400,
+    "n_train_per_fraction": {
+        "10": 160,
+        "25": 400,
+        "50": 799,
+        "100": 1597
+    },
+    "alpha_rgb": {
+        "10": 0.75,
+        "25": 1.0,
+        "50": 1.0,
+        "100": 1.0
+    },
+    "normalization_mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "normalization_std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "sklearn_version": "1.6.1",
+    "torch_version": "2.14.1+cu130",
+    "torchvision_version": "0.29.1+cu130",
+    "device": "cuda",
+    "gpu": "Tesla T4"
+}
