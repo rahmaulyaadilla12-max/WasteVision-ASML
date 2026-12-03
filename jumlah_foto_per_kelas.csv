@@ -1,0 +1,11 @@
+kelas,Terpilih sebelum audit,Training,Testing,Total setelah audit
+battery,98,78,20,98
+cardboard,180,144,36,180
+glass,266,212,53,265
+metal,165,131,33,164
+organic,145,116,29,145
+paper,199,159,40,199
+plastic,222,177,44,221
+textile,624,499,125,624
+trash,101,81,20,101
+TOTAL,2000,1597,400,1997
